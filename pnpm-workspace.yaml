@@ -1,6 +1,12 @@
 minimumReleaseAge: 12960 # 9 days
 minimumReleaseAgeStrict: true
+minimumReleaseAgeExclude:
+    - cross-spawn@7.1.2 # Windows command injection fix
 blockExoticSubdeps: true
+overrides:
+    "eslint>cross-spawn": 7.1.2
+    "@cloudflare/vite-plugin>ws": 8.23.0
+    "miniflare>ws": 8.23.0
 allowBuilds:
     "@swc/core": true
     esbuild: true
