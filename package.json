@@ -28,7 +28,7 @@
         "react-switch": "^7.1.0"
     },
     "devDependencies": {
-        "@cloudflare/vite-plugin": "^1.72.2",
+        "@cloudflare/vite-plugin": "^2.0.3",
         "@cloudflare/workers-types": "^4.20260702.1",
         "@eslint/js": "^9.39.5",
         "@types/node": "^26.6.12",
