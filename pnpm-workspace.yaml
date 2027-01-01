@@ -1,6 +1,9 @@
 minimumReleaseAge: 12960 # 9 days
 minimumReleaseAgeStrict: true
 blockExoticSubdeps: true
+overrides:
+    # Remove once the Cloudflare Vite plugin and Miniflare update their ws pins.
+    "ws@8.23.1": "8.23.4"
 allowBuilds:
     esbuild: true
     lightningcss: true
